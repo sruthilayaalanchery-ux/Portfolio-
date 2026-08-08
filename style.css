@@ -1,0 +1,194 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+nav{
+    background:#1f3a5f;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+}
+
+nav ul li a:hover{
+    color:#ffd54f;
+}
+.home{
+
+    text-align:center;
+
+    padding:50px;
+
+}
+.home img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #1f3a5f;
+}
+
+.home h1{
+
+    color:#1f3a5f;
+
+}
+
+.home p{
+
+    font-size:18px;
+
+}
+
+.quote{
+
+    color:gray;
+
+    font-style:italic;
+
+}
+/* Section Styling */
+
+section{
+
+    background:white;
+
+    margin:20px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+
+}
+
+section h2{
+
+    color:#1f3a5f;
+
+    border-bottom:2px solid #1f3a5f;
+
+    padding-bottom:8px;
+
+}
+
+/* Education Card */
+
+.card{
+
+    background:#f8fbff;
+
+    padding:15px;
+
+    border-left:5px solid #1f3a5f;
+
+    border-radius:8px;
+
+}
+/* Skills */
+
+.skill-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.skill{
+
+    background:#1f3a5f;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+}
+
+.skill:hover{
+
+    background:#0066cc;
+
+}
+<!-- Certifications -->
+
+<section id="certifications">
+
+    <h2>🏆 Certifications</h2>
+
+    <div class="certificate">
+
+        <h3>Microsoft Azure Seminar</h3>
+
+        <p>Participated in a seminar on Microsoft Azure.</p>
+
+    </div>
+
+    <div class="certificate">
+
+        <h3>NSS Participation</h3>
+
+        <p>Participated in National Service Scheme activities.</p>
+
+    </div>
+
+</section>
+/* Certificates */
+
+.certificate{
+
+    background:#f8fbff;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border-left:5px solid #1f3a5f;
+
+    border-radius:8px;
+
+}
+.skill{
+    background:#1f3a5f;
+    color:white;
+    padding:12px 20px;
+    border-radius:20px;
+    font-weight:bold;
+}
+footer{
+    background:#1f3a5f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+footer p{
+    margin:0;
+}
